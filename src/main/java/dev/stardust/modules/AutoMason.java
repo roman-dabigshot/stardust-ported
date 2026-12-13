@@ -118,8 +118,8 @@ public class AutoMason extends Module {
 
     private int timer = 0;
     private boolean notified = false;
-    private @Nullable ItemStack targetStack = null;
-    private @Nullable ItemStack outputStack = null;
+    private  ItemStack targetStack = null;
+    private  ItemStack outputStack = null;
     private final IntArrayList projectedEmpty = new IntArrayList();
     private final IntArrayList processedSlots = new IntArrayList();
     private final ArrayDeque<Packet<?>> packetQueue = new ArrayDeque<>();
@@ -282,7 +282,7 @@ public class AutoMason extends Module {
         if (disableOnDone.get()) toggle();
     }
 
-    private @Nullable Packet<?> generatePacket(StonecutterScreenHandler handler) {
+    private  Packet<?> generatePacket(StonecutterScreenHandler handler) {
         if (mc.player == null || mc.world == null) return null;
         Int2ObjectMap<ItemStack> changedSlots = new Int2ObjectOpenHashMap<>();
 

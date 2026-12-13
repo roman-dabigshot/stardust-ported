@@ -14,7 +14,7 @@ import meteordevelopment.meteorclient.gui.widgets.WWidget;
 public class MinesweeperScreen extends WindowScreen {
     private final GuiTheme theme;
     private final Minesweeper module;
-    private @Nullable Cell<? extends WWidget> widget = null;
+    private  Cell<? extends WWidget> widget = null;
 
     public MinesweeperScreen(Minesweeper module, GuiTheme theme, String title) {
         super(theme, title);

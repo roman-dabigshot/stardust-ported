@@ -4,7 +4,6 @@ import java.util.List;
 import java.util.ArrayList;
 import dev.stardust.Stardust;
 import net.minecraft.text.Text;
-import javax.annotation.Nullable;
 import dev.stardust.util.StardustUtil;
 import net.minecraft.sound.MusicSound;
 import net.minecraft.sound.SoundEvents;
@@ -1033,7 +1032,7 @@ public class MusicTweaks extends Module {
     public float getVolumeAdjustment() { return volume.get() / 100f; }
     public boolean overrideDelay() { return overrideDelayMode.get(); }
     public DisplayType getDisplayMode() { return displayTypeSetting.get(); }
-    public void setCurrentSong(@Nullable String id) { currentSong = id; }
+    public void setCurrentSong( String id) { currentSong = id; }
     public int getTimeUntilNextSong() { return timeUntilNextSong.get() * 20; }
     public float getPitchAdjustment() { return pitchAdjustment.get() / 1000f; }
     public boolean shouldDisplayNowPlaying() { return displayNowPlaying.get(); }
@@ -1043,13 +1042,13 @@ public class MusicTweaks extends Module {
         Ascending, Descending
     }
 
-    @Nullable
+    
     private String lastDim = null;
-    @Nullable
+    
     private String currentSong = null;
-    @Nullable
+    
     private MusicSound currentType = null;
-    @Nullable
+    
     private PitchDirection lastDirection = null;
 
     private String rcc = StardustUtil.rCC();

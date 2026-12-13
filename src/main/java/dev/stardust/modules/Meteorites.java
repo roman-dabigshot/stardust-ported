@@ -188,8 +188,8 @@ public class Meteorites extends Module {
 
     private boolean loaded;
     public boolean enteredCheatCode;
-    public @Nullable SaveData saveData = null;
-    public @Nullable HighScore highScore = null;
+    public  SaveData saveData = null;
+    public  HighScore highScore = null;
 
     public void saveGame(SaveData data) {
         saveData = data;

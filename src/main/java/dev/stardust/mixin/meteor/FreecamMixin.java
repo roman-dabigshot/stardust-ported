@@ -72,25 +72,25 @@ public abstract class FreecamMixin {
     @Unique
     private int clicks = 0;
     @Unique
-    @Nullable
+    
     private Instant clickedAt = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> clickToCome = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> useBaritoneChat = null;
     @Unique
-    @Nullable
+    
     private Setting<String> baritoneChatPrefix = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> doubleClickToCome = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> satelliteCameraMode = null;
     @Unique
-    @Nullable
+    
     private Setting<Double> orbitHeight = null;
 
     @Inject(method = "<init>", at = @At(value = "FIELD", target = "Lmeteordevelopment/meteorclient/systems/modules/render/Freecam;rotate:Lmeteordevelopment/meteorclient/settings/Setting;"))

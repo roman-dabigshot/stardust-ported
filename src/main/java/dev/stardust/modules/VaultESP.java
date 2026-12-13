@@ -133,7 +133,7 @@ public class VaultESP extends Module {
             .build()
     );
 
-    private @Nullable BlockPos goal = null;
+    private  BlockPos goal = null;
     private final Set<Long> looted = new LongOpenHashSet();
     private final List<BlockPos> notified = new ArrayList<>();
 

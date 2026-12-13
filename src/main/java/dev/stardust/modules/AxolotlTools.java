@@ -6,7 +6,6 @@ import net.minecraft.item.Item;
 import net.minecraft.util.Hand;
 import net.minecraft.item.Items;
 import dev.stardust.util.MsgUtil;
-import javax.annotation.Nullable;
 import net.minecraft.fluid.Fluids;
 import net.minecraft.entity.Entity;
 import net.minecraft.item.ItemStack;
@@ -298,7 +297,7 @@ public class AxolotlTools extends Module {
         return false;
     }
 
-    @Nullable
+    
     private BlockPos getNearbyWaterSource(boolean toEmpty) {
         if (mc.world == null || mc.player == null) return null;
         for (BlockPos pos : BlockPos.iterateOutwards(mc.player.getBlockPos(), 4, toEmpty ? 1 : 4, 4)) {

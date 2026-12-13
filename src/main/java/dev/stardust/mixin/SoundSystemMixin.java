@@ -2,7 +2,6 @@ package dev.stardust.mixin;
 
 import java.util.Map;
 import net.minecraft.text.Text;
-import javax.annotation.Nullable;
 import net.minecraft.client.sound.*;
 import org.spongepowered.asm.mixin.*;
 import dev.stardust.modules.MusicTweaks;
@@ -39,7 +38,7 @@ public class SoundSystemMixin {
         MusicTweaks tweaks = modules.get(MusicTweaks.class);
 
         boolean playing = false;
-        @Nullable String songID = null;
+         String songID = null;
         for (SoundInstance instance : sources.keySet()) {
             Sound sound = instance.getSound();
             if (sound == null) continue;

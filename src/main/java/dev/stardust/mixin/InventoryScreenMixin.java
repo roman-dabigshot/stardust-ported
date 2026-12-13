@@ -1,7 +1,6 @@
 package dev.stardust.mixin;
 
 import net.minecraft.text.Text;
-import javax.annotation.Nullable;
 import dev.stardust.modules.Loadouts;
 import dev.stardust.util.StardustUtil;
 import org.spongepowered.asm.mixin.Mixin;
@@ -30,13 +29,13 @@ public abstract class InventoryScreenMixin extends RecipeBookScreen<PlayerScreen
         super(handler, recipeBook, inventory, title);
     }
 
-    @Unique @Nullable
+    @Unique 
     private Loadouts loadouts = null;
 
-    @Unique @Nullable
+    @Unique 
     private ButtonWidget saveLoadoutButton = null;
 
-    @Unique @Nullable
+    @Unique 
     private ButtonWidget loadLoadoutButton = null;
 
     @Unique

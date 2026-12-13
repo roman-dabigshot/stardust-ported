@@ -5,7 +5,6 @@ import java.nio.file.*;
 import javax.imageio.ImageIO;
 import net.minecraft.text.Text;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import java.awt.image.BufferedImage;
 import dev.stardust.util.StardustUtil;
 import net.minecraft.sound.SoundEvents;
@@ -44,9 +43,9 @@ public class Panorama extends Command {
     private boolean isWarming = false;
     private boolean takingPanorama = false;
     private boolean readyToAssemble = false;
-    @Nullable
+    
     private Path currentPanoramaDir = null;
-    @Nullable
+    
     private MinecraftClient instance = null;
 
     private void takeWarmedScreenshot() {

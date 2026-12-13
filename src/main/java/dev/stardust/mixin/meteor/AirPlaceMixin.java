@@ -67,7 +67,7 @@ public abstract class AirPlaceMixin extends Module {
     @Unique
     private boolean justUsed = false;
     @Unique
-    private @Nullable Setting<Boolean> bypass = null;
+    private  Setting<Boolean> bypass = null;
 
     @Unique
     @Override

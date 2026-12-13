@@ -50,23 +50,23 @@ public class MapUtil {
             }
         }
 
-        static @Nullable xaero.hud.minimap.module.MinimapSession getMinimapSession() {
+        static  xaero.hud.minimap.module.MinimapSession getMinimapSession() {
             return xaero.hud.minimap.BuiltInHudModules.MINIMAP.getCurrentSession();
         }
 
-        static @Nullable xaero.hud.minimap.world.MinimapWorld getWaypointWorld() {
+        static  xaero.hud.minimap.world.MinimapWorld getWaypointWorld() {
             xaero.hud.minimap.module.MinimapSession session = getMinimapSession();
             if (session == null) return null;
             return session.getWorldManager().getCurrentWorld();
         }
 
-        static @Nullable xaero.hud.minimap.waypoint.set.WaypointSet getWaypointSet() {
+        static  xaero.hud.minimap.waypoint.set.WaypointSet getWaypointSet() {
             xaero.hud.minimap.world.MinimapWorld currentWorld = getWaypointWorld();
             if (currentWorld == null) return null;
             return currentWorld.getCurrentWaypointSet();
         }
 
-        static @Nullable xaero.common.minimap.waypoints.Waypoint getWaypointByCoordinate(int x, int z) {
+        static  xaero.common.minimap.waypoints.Waypoint getWaypointByCoordinate(int x, int z) {
             xaero.hud.minimap.waypoint.set.WaypointSet waypointSet = getWaypointSet();
             if (waypointSet == null) return null;
             for (xaero.common.minimap.waypoints.Waypoint waypoint : waypointSet.getWaypoints()) {

@@ -8,7 +8,6 @@ import net.minecraft.item.Item;
 import net.minecraft.text.Text;
 import net.minecraft.item.Items;
 import dev.stardust.util.MsgUtil;
-import javax.annotation.Nullable;
 import net.minecraft.item.ItemStack;
 import java.util.concurrent.TimeUnit;
 import dev.stardust.util.StardustUtil;
@@ -245,8 +244,8 @@ public class RoadTrip extends Module {
     private int ticksSinceWarned = 0;
     private long logOutTimer = -69L;
     private long timerTimestamp = 0L;
-    private @Nullable BlockPos lastPos = null;
-    private @Nullable Text disconnectReason = null;
+    private  BlockPos lastPos = null;
+    private  Text disconnectReason = null;
     private int bufferSize = averageSpeedMinutes.get() * 1200;
     private final ArrayDeque<Double> bpsValues = new ArrayDeque<>();
 

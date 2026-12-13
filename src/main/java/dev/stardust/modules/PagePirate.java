@@ -390,7 +390,7 @@ public class PagePirate extends Module {
         }
     }
 
-    private void makeLocalCopy(@Nullable WrittenBookContentComponent metadata, List<String> pages, String piratedFrom) {
+    private void makeLocalCopy( WrittenBookContentComponent metadata, List<String> pages, String piratedFrom) {
         ArrayList<String> filtered = new ArrayList<>(pages.stream()
             .map(this::formatPageText)
             .map(this::decodeUnicodeChars)
@@ -566,7 +566,7 @@ public class PagePirate extends Module {
         booksInItemFrames.clear();
     }
 
-    private record PirateTask(@Nullable WrittenBookContentComponent metadata, String piratedFrom, List<String> pages) {
+    private record PirateTask( WrittenBookContentComponent metadata, String piratedFrom, List<String> pages) {
         public List<String> getPages() { return this.pages; }
         public String getPiratedFrom() { return this.piratedFrom; }
         public WrittenBookContentComponent getData() { return this.metadata; }

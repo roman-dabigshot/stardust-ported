@@ -4,7 +4,6 @@ import org.lwjgl.glfw.GLFW;
 import net.minecraft.text.Text;
 import dev.stardust.util.MsgUtil;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import net.minecraft.item.ItemStack;
 import net.minecraft.entity.EntityType;
 import org.spongepowered.asm.mixin.Mixin;
@@ -36,7 +35,7 @@ public abstract class PeekScreenMixin extends ShulkerBoxScreen {
     }
 
     @Unique
-    private @Nullable BetterTooltips btt = null;
+    private  BetterTooltips btt = null;
 
     // See BetterTooltipsMixin.java
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true, remap = true)

@@ -19,9 +19,9 @@ public class SolitaireScreen extends WindowScreen {
     }
 
     private final Solitaire module;
-    private @Nullable Cell<? extends WWidget> widget = null;
+    private  Cell<? extends WWidget> widget = null;
 
-    public @Nullable Cell<? extends WWidget> getWidget() {
+    public  Cell<? extends WWidget> getWidget() {
         return widget;
     }
 

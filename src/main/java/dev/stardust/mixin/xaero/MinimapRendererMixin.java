@@ -33,13 +33,13 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(value = MinimapRenderer.class, remap = false)
 public class MinimapRendererMixin {
     @Unique
-    private @Nullable Solitaire solitaire = null;
+    private  Solitaire solitaire = null;
 
     @Unique
-    private @Nullable Meteorites meteorites = null;
+    private  Meteorites meteorites = null;
 
     @Unique
-    private @Nullable Minesweeper minesweeper = null;
+    private  Minesweeper minesweeper = null;
 
     @Unique
     private static volatile Class<?> ISCREENBASE_CLASS_HANDLE = null;

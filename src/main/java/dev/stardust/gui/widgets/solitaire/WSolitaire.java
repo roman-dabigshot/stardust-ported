@@ -52,7 +52,7 @@ public class WSolitaire extends WWidget {
     private double dragX, dragY;
     public boolean dragging = false;
     private int dragOriginIndex = -1;
-    private @Nullable Move lastMove = null;
+    private  Move lastMove = null;
     private List<Card> dragOriginPile = null;
     private List<Card> draggedCards = new ArrayList<>();
 

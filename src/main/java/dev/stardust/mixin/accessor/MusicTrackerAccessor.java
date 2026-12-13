@@ -1,6 +1,5 @@
 package dev.stardust.mixin.accessor;
 
-import javax.annotation.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import net.minecraft.client.sound.MusicTracker;
 import net.minecraft.client.sound.SoundInstance;
@@ -12,6 +11,6 @@ public interface MusicTrackerAccessor {
     void setTimeUntilNextSong(int time);
 
     @Accessor("current")
-    @Nullable
+    
     SoundInstance getCurrent();
 }

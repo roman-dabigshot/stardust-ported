@@ -1,7 +1,6 @@
 package dev.stardust.mixin.meteor;
 
 import net.minecraft.text.Text;
-import javax.annotation.Nullable;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -36,12 +35,12 @@ public class BetterTooltipsMixin extends Module {
     }
 
     @Unique
-    private @Nullable Setting<Boolean> rawDamageTag = null;
+    private  Setting<Boolean> rawDamageTag = null;
     @Unique
-    private @Nullable Setting<Boolean> trueDurability = null;
+    private  Setting<Boolean> trueDurability = null;
     @Unique
     @SuppressWarnings({"FieldCanBeLocal", "unused"})
-    private @Nullable Setting<Boolean> peekGhostItems = null;
+    private  Setting<Boolean> peekGhostItems = null;
 
     @Inject(method = "<init>", at = @At(value = "FIELD", target = "Lmeteordevelopment/meteorclient/systems/modules/render/BetterTooltips;beehive:Lmeteordevelopment/meteorclient/settings/Setting;"))
     private void addTrueDurabilitySetting(CallbackInfo ci) {

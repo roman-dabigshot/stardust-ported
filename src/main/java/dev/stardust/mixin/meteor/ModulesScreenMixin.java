@@ -32,7 +32,7 @@ public abstract class ModulesScreenMixin extends TabScreen {
     }
 
     @Unique
-    @Nullable
+    
     private Instant createdAt = null;
 
     @Inject(method = "createCategory", at = @At("HEAD"))
