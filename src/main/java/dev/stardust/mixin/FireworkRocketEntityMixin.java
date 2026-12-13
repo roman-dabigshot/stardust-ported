@@ -29,10 +29,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class FireworkRocketEntityMixin implements FlyingItemEntity {
 
     @Shadow
-    private @Nullable LivingEntity shooter;
+    private  LivingEntity shooter;
 
     @Unique
-    private @Nullable RocketMan rm;
+    private  RocketMan rm;
 
     // See RocketMan.java
     @Inject(method = "tick", at = @At("HEAD"))

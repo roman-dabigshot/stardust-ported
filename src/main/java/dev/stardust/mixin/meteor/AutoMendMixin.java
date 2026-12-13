@@ -51,16 +51,16 @@ public abstract class AutoMendMixin extends Module {
     @Unique
     private boolean didWearMending = false;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> auto = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> wearMendElytras = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> mendElytrasOnly = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> ignoreOffhand = null;
 
     @Unique

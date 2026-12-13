@@ -33,7 +33,7 @@ public class Stardust extends MeteorAddon {
     public static final Category CATEGORY = new Category("Stardust", StardustUtil.chooseMenuIcon());
 
     private PacketManager packetManager;
-    public static @Nullable TimeUtil TIME;
+    public static  TimeUtil TIME;
 
     @Override
     public void onInitialize() {

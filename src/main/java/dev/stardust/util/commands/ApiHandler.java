@@ -5,7 +5,6 @@ import java.net.http.*;
 import java.time.Duration;
 import net.minecraft.text.Text;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import java.net.URISyntaxException;
 import dev.stardust.util.StardustUtil;
 import net.minecraft.client.MinecraftClient;
@@ -31,7 +30,7 @@ public class ApiHandler {
         }
     }
 
-    @Nullable
+    
     public String fetchResponse(String requestString) {
         HttpClient client = HttpClient.newHttpClient();
 

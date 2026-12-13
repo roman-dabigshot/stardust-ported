@@ -43,10 +43,10 @@ public abstract class NotifierMixin extends Module {
     private ArrayListDeque<Text> messageQueue;
 
     @Unique
-    @Nullable
+    
     private Setting<Boolean> greeterNotifications = null;
     @Unique
-    @Nullable
+    
     private Setting<StardustUtil.TextFormat> notificationFormatting = null;
 
     @Unique

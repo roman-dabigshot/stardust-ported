@@ -33,7 +33,7 @@ public abstract class EntryListWidgetMixin<E extends EntryListWidget.Entry<E>> e
     protected abstract E getEntry(int index);
 
     @Shadow
-    private @Nullable E hoveredEntry;
+    private  E hoveredEntry;
 
     @Shadow
     protected abstract boolean isSelectedEntry(int index);

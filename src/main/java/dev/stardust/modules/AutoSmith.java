@@ -296,10 +296,10 @@ public class AutoSmith extends Module {
     private boolean foundTemplates = false;
     private boolean resettingTemplates = false;
     private boolean resettingMaterials = false;
-    private @Nullable ItemStack trimStack = null;
-    private @Nullable ItemStack materialStack = null;
-    private @Nullable ItemStack equipmentStack = null;
-    private @Nullable EquipmentType currentlyLookingFor = null;
+    private  ItemStack trimStack = null;
+    private  ItemStack materialStack = null;
+    private  ItemStack equipmentStack = null;
+    private  EquipmentType currentlyLookingFor = null;
     private final IntArrayList projectedEmpty = new IntArrayList();
     private final IntArrayList processedSlots = new IntArrayList();
     private final List<EquipmentType> exhaustedArmorTypes = new ArrayList<>();
@@ -921,7 +921,7 @@ public class AutoSmith extends Module {
     }
 
     @SuppressWarnings("deprecation")
-    private @Nullable ClickSlotC2SPacket generateSmithingPacket(SmithingScreenHandler handler) {
+    private  ClickSlotC2SPacket generateSmithingPacket(SmithingScreenHandler handler) {
         if (mc.player == null) return null;
         Int2ObjectMap<ItemStack> changedSlots = new Int2ObjectOpenHashMap<>();
         if (trimStack != null && materialStack != null && equipmentStack != null) {
@@ -1286,7 +1286,7 @@ public class AutoSmith extends Module {
         return -1;
     }
 
-    private @Nullable Item getNeededPatternItem(ItemStack armorToTrim) {
+    private  Item getNeededPatternItem(ItemStack armorToTrim) {
         Item neededPattern = null;
         switch (getEquipmentType((ArmorItem) armorToTrim.getItem())) {
             case BOOTS -> {
@@ -1382,7 +1382,7 @@ public class AutoSmith extends Module {
         return neededPattern;
     }
 
-    private @Nullable Item getNeededMaterialItem(ItemStack armorToTrim) {
+    private  Item getNeededMaterialItem(ItemStack armorToTrim) {
         Item neededMaterial = null;
         switch (getEquipmentType((ArmorItem) armorToTrim.getItem())) {
             case BOOTS -> {

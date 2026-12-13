@@ -34,7 +34,7 @@ public abstract class AbstractSignEditScreenMixin extends Screen {
     @Final
     protected SignBlockEntity blockEntity;
     @Shadow
-    private @Nullable SelectionManager selectionManager;
+    private  SelectionManager selectionManager;
     @Shadow
     protected abstract void setCurrentRowMessage(String message);
 

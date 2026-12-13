@@ -2,7 +2,6 @@ package dev.stardust.mixin;
 
 import java.util.ArrayList;
 import net.minecraft.text.Text;
-import javax.annotation.Nullable;
 import org.spongepowered.asm.mixin.*;
 import dev.stardust.util.StardustUtil;
 import dev.stardust.modules.BookTools;
@@ -38,7 +37,7 @@ public abstract class BookEditScreenMixin extends Screen {
     @Unique
     private String activeFormatting = "";
     @Unique
-    private @Nullable StardustUtil.RainbowColor lastCC = null;
+    private  StardustUtil.RainbowColor lastCC = null;
     @Unique
     private final ArrayList<ButtonWidget> buttons = new ArrayList<>();
 

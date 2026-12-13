@@ -122,8 +122,8 @@ public class Grinder extends Module {
 
     private int timer = 0;
     private boolean notified = false;
-    private @Nullable ItemStack combinedItem = null;
-    private @Nullable ItemStack currentTarget = null;
+    private  ItemStack combinedItem = null;
+    private  ItemStack currentTarget = null;
     private final IntArrayList projectedEmpty = new IntArrayList();
     private final IntArrayList processedSlots = new IntArrayList();
 
@@ -182,7 +182,7 @@ public class Grinder extends Module {
         if (disableOnDone.get()) toggle();
     }
 
-    private @Nullable ClickSlotC2SPacket generatePacket(GrindstoneScreenHandler handler) {
+    private  ClickSlotC2SPacket generatePacket(GrindstoneScreenHandler handler) {
         if (mc.player == null) return null;
         Int2ObjectMap<ItemStack> changedSlots = new Int2ObjectOpenHashMap<>();
 

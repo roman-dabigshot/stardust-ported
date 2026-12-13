@@ -27,7 +27,7 @@ public abstract class TitleScreenMixin extends Screen {
     private static final ServerInfo OLD_SERVER = new ServerInfo("2b2t", "2b2t.org", ServerInfo.ServerType.OTHER);
 
     @Shadow
-    private @Nullable SplashTextRenderer splashText;
+    private  SplashTextRenderer splashText;
 
     protected TitleScreenMixin(Text title) {
         super(title);
@@ -36,7 +36,7 @@ public abstract class TitleScreenMixin extends Screen {
     @Unique
     private int timer = 0;
     @Unique
-    private @Nullable MinecraftClient mc = null;
+    private  MinecraftClient mc = null;
 
     @Unique
     private void onClick2b2tButton(ButtonWidget btn) {

@@ -223,7 +223,7 @@ public class Archaeology extends Module {
     private long lastPing = 0L;
     private int ticksBrushing = 0;
     private long lastNotified = 0L;
-    private @Nullable BlockPos lastFoundPos = null;
+    private  BlockPos lastFoundPos = null;
     private final List<Long> toIgnore = new LongArrayList();
     private final Set<BlockPos> goodBlocks = new HashSet<>();
     private final BlockPos.Mutable testPos = new BlockPos.Mutable();

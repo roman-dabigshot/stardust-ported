@@ -45,7 +45,7 @@ public abstract class ScreenMixin extends AbstractParentElement implements Drawa
 
     // See ChatSigns.java
     @Inject(method = "handleTextClick", at = @At("HEAD"), cancellable = true)
-    private void handleClickESP(@Nullable Style style, CallbackInfoReturnable<Boolean> cir) {
+    private void handleClickESP( Style style, CallbackInfoReturnable<Boolean> cir) {
         if (style == null) return;
         ClickEvent event = style.getClickEvent();
         if (event == null || event.getAction() != ClickEvent.Action.RUN_COMMAND) return;

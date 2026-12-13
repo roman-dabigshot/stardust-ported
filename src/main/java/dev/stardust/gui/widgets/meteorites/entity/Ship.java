@@ -611,7 +611,7 @@ public class Ship extends Entity {
         this.setPowerup(nextPower);
     }
 
-    public void gainNewPowerup(@Nullable Powerups excludeLast, WMeteorites widget) {
+    public void gainNewPowerup( Powerups excludeLast, WMeteorites widget) {
         this.resetGun();
         this.resetHull();
         this.resetPhase();

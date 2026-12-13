@@ -26,7 +26,7 @@ public abstract class LivingEntityMixin extends Entity
     }
 
     @Unique
-    @Nullable private RocketMan rm;
+     private RocketMan rm;
 
     // See RocketMan.java
     @Inject(method = "calcGlidingVelocity", at = @At(value = "INVOKE", target = "Ljava/lang/Math;sqrt(D)D"))

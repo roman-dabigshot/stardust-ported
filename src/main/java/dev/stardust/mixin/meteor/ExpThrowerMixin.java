@@ -31,11 +31,11 @@ public abstract class ExpThrowerMixin extends Module {
     }
 
     @Unique
-    private @Nullable Setting<Integer> levelCap = null;
+    private  Setting<Integer> levelCap = null;
     @Unique
-    private @Nullable Setting<Boolean> autoToggle = null;
+    private  Setting<Boolean> autoToggle = null;
     @Unique
-    private @Nullable Setting<Boolean> hotbarSwap = null;
+    private  Setting<Boolean> hotbarSwap = null;
 
     @Inject(method = "<init>", at = @At("TAIL"))
     private void addLevelCapSetting(CallbackInfo ci) {

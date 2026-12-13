@@ -18,7 +18,6 @@ import dev.stardust.util.MsgUtil;
 import dev.stardust.util.LogUtil;
 import dev.stardust.util.MapUtil;
 import net.minecraft.world.World;
-import javax.annotation.Nullable;
 import java.util.stream.Collectors;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.text.ClickEvent;
@@ -360,10 +359,10 @@ public class ChatSigns extends Module {
     private int clusterAmount = 0;
     private int fullClusterAmount = 0;
     private int emptyClusterAmount = 0;
-    @Nullable private Text disconnectReason = null;
-    @Nullable private BlockPos lastFocusedSign = null;
-    @Nullable private BlockPos lastFullClusterPos = null;
-    @Nullable private BlockPos lastEmptyClusterPos = null;
+     private Text disconnectReason = null;
+     private BlockPos lastFocusedSign = null;
+     private BlockPos lastFullClusterPos = null;
+     private BlockPos lastEmptyClusterPos = null;
     private final HashSet<BlockPos> posSet = new HashSet<>();
     private final HashSet<BlockPos> oldSet = new HashSet<>();
     private final ArrayList<String> blacklisted = new ArrayList<>();
@@ -375,7 +374,7 @@ public class ChatSigns extends Module {
     private final Pattern fullYearsPattern = Pattern.compile("202[0-9]");
     private final Pattern fullDatesPattern = Pattern.compile("\\b(\\d{1,2}[-/\\. _,'+]\\d{1,2}[-/\\. _,'+]\\d{2,4}|\\d{4}[-/\\. _,'+]\\d{1,2}[-/\\. _,'+]\\d{1,2})\\b");
 
-    @Nullable
+    
     private BlockPos getTargetedSign() {
         ClientPlayerEntity player = mc.player;
         if (player == null || mc.world == null) return null;
@@ -407,7 +406,7 @@ public class ChatSigns extends Module {
         return !sbe.getFrontText().hasText(mc.player) && !sbe.getBackText().hasText(mc.player);
     }
 
-    @Nullable
+    
     private LocalDate parseDate(String dateStr) {
         String[] delimiters = {
             ".", "-", "_", ",", "'", "+", "\\"

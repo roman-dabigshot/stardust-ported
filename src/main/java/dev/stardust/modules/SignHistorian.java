@@ -14,7 +14,6 @@ import net.minecraft.util.Pair;
 import net.minecraft.nbt.NbtOps;
 import dev.stardust.util.MsgUtil;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import net.minecraft.world.World;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.DyeColor;
@@ -275,8 +274,8 @@ public class SignHistorian extends Module {
     private int packetTimer = 0;
     private int rotationPriority = 69420;
     private boolean didDisableWaxAura = false;
-    private @Nullable BlockPos lastTargetedSign = null;
-    private @Nullable RegistryKey<World> currentDim = null;
+    private  BlockPos lastTargetedSign = null;
+    private  RegistryKey<World> currentDim = null;
     private final HashSet<String> blacklisted = new HashSet<>();
     private final Set<BlockPos> signsBrokenByPlayer = new HashSet<>();
     private final Set<SignBlockEntity> modifiedSigns = new HashSet<>();
@@ -451,7 +450,7 @@ public class SignHistorian extends Module {
         return new Vec3d(offsetX, offsetY, offsetZ);
     }
 
-    private SettingColor colorFromWoodType(@Nullable WoodType type) {
+    private SettingColor colorFromWoodType( WoodType type) {
         if (type == null || !dynamicColor.get()) {
             return dangerESP.get().sideColor;
         } else if (type == WoodType.OAK) {
@@ -479,7 +478,7 @@ public class SignHistorian extends Module {
         } else return dangerESP.get().sideColor;
     }
 
-    @Nullable
+    
     private BlockPos getTargetedSign() {
         ClientPlayerEntity player = mc.player;
         if (player == null || mc.world == null) return null;
@@ -493,7 +492,7 @@ public class SignHistorian extends Module {
     }
 
     // See AbstractSignEditScreenMixin.java
-    public @Nullable SignText getRestoration(SignBlockEntity sign) {
+    public  SignText getRestoration(SignBlockEntity sign) {
         if (!serverSigns.containsKey(sign.getPos())) return null;
         Pair<SignBlockEntity, BlockState> data = serverSigns.get(sign.getPos());
 

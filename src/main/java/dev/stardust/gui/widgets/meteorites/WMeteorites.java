@@ -40,8 +40,8 @@ public class WMeteorites extends WWidget {
     public boolean CHEAT_MODE;
     public final Meteorites module;
     public final FieldSize fieldSize;
-    public @Nullable HighScore highScore;
-    public @Nullable String currentGameTip;
+    public  HighScore highScore;
+    public  String currentGameTip;
     public final StarfieldRenderer starfield;
 
     public int wave;
@@ -75,7 +75,7 @@ public class WMeteorites extends WWidget {
     public Bullet[] bullets = new Bullet[MAX_BULLETS * 4];
 
     private long lastThrustSoundMs = 0;
-    private @Nullable SoundInstance thrustInstance = null;
+    private  SoundInstance thrustInstance = null;
     public static final ReferenceList<SoundEvent> BREAK_SOUNDS = ReferenceList.of(
         SoundEvents.BLOCK_CALCITE_BREAK, SoundEvents.ENTITY_TURTLE_EGG_BREAK,
         SoundEvents.BLOCK_SUSPICIOUS_GRAVEL_BREAK, SoundEvents.BLOCK_ANCIENT_DEBRIS_BREAK,
@@ -147,9 +147,9 @@ public class WMeteorites extends WWidget {
         if (module.gameTips.get()) cycleNewGameTip();
     }
 
-    public @Nullable SettingColor prevShipColor = null;
-    public @Nullable SettingColor prevFlameColor = null;
-    public @Nullable SettingColor prevBulletColor = null;
+    public  SettingColor prevShipColor = null;
+    public  SettingColor prevFlameColor = null;
+    public  SettingColor prevBulletColor = null;
 
     public boolean shouldRestoreColorSettings() {
         return (player.getPowerup().equals(Powerups.STARDUST)

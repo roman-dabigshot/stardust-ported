@@ -48,7 +48,7 @@ public class RocketJump extends Module {
     private int swapSlot = -1;
     private boolean jumped = false;
     private boolean jumping = false;
-    private @Nullable Item chestplate = null;
+    private  Item chestplate = null;
 
     private void starFlying() {
         if (mc.player == null || mc.getNetworkHandler() == null) return;

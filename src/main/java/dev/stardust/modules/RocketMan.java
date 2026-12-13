@@ -9,7 +9,6 @@ import net.minecraft.item.Item;
 import net.minecraft.item.Items;
 import dev.stardust.util.MsgUtil;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import net.minecraft.entity.Entity;
 import net.minecraft.item.ItemStack;
 import dev.stardust.util.StardustUtil;
@@ -530,9 +529,9 @@ public class RocketMan extends Module {
     public boolean durationBoosted = false;
     private String rcc = StardustUtil.rCC();
     private long assistTimer = assistCooldown.get();
-    public @Nullable Long extensionStartTime = null;
-    public @Nullable BlockPos extensionStartPos = null;
-    public @Nullable FireworkRocketEntity currentRocket = null;
+    public  Long extensionStartTime = null;
+    public  BlockPos extensionStartPos = null;
+    public  FireworkRocketEntity currentRocket = null;
     private final ArrayList<CommonPongC2SPacket> pongQueue = new ArrayList<>();
 
     private void useFireworkRocket(String caller) {

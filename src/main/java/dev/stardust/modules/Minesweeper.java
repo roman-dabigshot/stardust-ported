@@ -252,7 +252,7 @@ public class Minesweeper extends Module {
             .build()
     );
 
-    public @Nullable WMinesweeper.SaveState saveData = null;
+    public  WMinesweeper.SaveState saveData = null;
 
     public void saveGame(WMinesweeper.SaveState data) {
         saveData = data;

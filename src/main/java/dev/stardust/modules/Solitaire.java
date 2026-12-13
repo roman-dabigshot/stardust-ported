@@ -83,7 +83,7 @@ public class Solitaire extends Module {
             .build()
     );
 
-    public @Nullable SaveState saveData = null;
+    public  SaveState saveData = null;
 
     public void saveGame(SaveState data) {
         saveData = data;

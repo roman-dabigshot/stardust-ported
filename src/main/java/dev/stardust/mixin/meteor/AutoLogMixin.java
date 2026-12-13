@@ -2,7 +2,6 @@ package dev.stardust.mixin.meteor;
 
 import net.minecraft.text.Text;
 import dev.stardust.util.LogUtil;
-import javax.annotation.Nullable;
 import dev.stardust.util.StardustUtil;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
@@ -51,10 +50,10 @@ public abstract class AutoLogMixin extends Module {
     @Unique
     private long requestedDcAt = 0L;
     @Unique
-    @Nullable
+    
     private Text disconnectReason = null;
     @Unique
-    @Nullable
+    
     private Setting<Boolean> forceKick = null;
 
     @Override

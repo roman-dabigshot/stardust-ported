@@ -162,7 +162,7 @@ public class WaxAura extends Module {
     private int timer = 0;
     private int combSlot = -1;
     private int rotPriority = 69420;
-    private @Nullable SignBlockEntity currentSign = null;
+    private  SignBlockEntity currentSign = null;
     private final HashSet<String> blacklisted = new HashSet<>();
     private final HashSet<BlockPos> signsToESP = new HashSet<>();
     private final HashSet<SignBlockEntity> signsToWax = new HashSet<>();
